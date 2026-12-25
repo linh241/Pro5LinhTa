@@ -1,0 +1,17 @@
+Copyright (c) 2026 Linh Ta (Ta Tung Linh). All rights reserved.
+Created by Linh Ta - https://linh241.github.io/Pro5LinhTa/
+
+This website is not open source. Its design, illustrations, 3D models, animations, sounds, text and original code
+may be viewed in a browser at the address above. Without prior written permission you may not copy, modify, republish,
+redistribute, sell or host them, in whole or in part, remove or alter the author's credit, or use them to train or
+prompt a system that reproduces them.
+
+Rights that GitHub's Terms of Service give to users of GitHub for public repositories are not affected.
+
+Not covered by this notice, and still the property of their owners:
+- product names, logos and product screens shown as portfolio work (including HIVO and LuatVietnam)
+- certificates and award marks
+- open-source libraries (three, lenis, Rapier) and fonts (Phudu, Be Vietnam Pro), under their own licences
+
+All rights reserved. Moi quyen duoc bao luu.
+Permission requests: use the email address in the Contact section of the website.
